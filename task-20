@@ -1,0 +1,278 @@
+# PROJECT: DESIGN AN UNBIASED 10-QUESTION SURVEY
+
+## 1. INTRODUCTION
+
+The objective of this project is to design a 10-question unbiased survey using appropriate question types and measurement scales.
+
+The survey topic selected for this project is "Customer Shopping Experience Survey".
+
+This survey aims to understand customers' shopping habits, preferences, satisfaction levels, and suggestions for improvement.
+
+## 2. SURVEY OBJECTIVES
+
+1. Understand customer shopping habits.
+2. Identify preferred shopping methods.
+3. Understand customer product preferences.
+4. Measure customer satisfaction.
+5. Identify factors influencing purchasing decisions.
+6. Collect customer feedback and suggestions.
+
+## 3. SURVEY QUESTIONS
+
+### Question 1: How often do you shop?
+
+Question Type: Multiple Choice
+
+Options:
+- Daily
+- Weekly
+- Monthly
+- Occasionally
+- Rarely
+
+Purpose:
+To understand customers' shopping frequency.
+
+### Question 2: Which shopping method do you prefer?
+
+Question Type: Multiple Choice
+
+Options:
+- Online Shopping
+- In-store Shopping
+- Both Equally
+
+Purpose:
+To identify customers' preferred shopping methods.
+
+### Question 3: What type of products do you purchase most often?
+
+Question Type: Dropdown
+
+Options:
+- Electronics
+- Clothing
+- Groceries
+- Furniture
+- Beauty and Personal Care
+- Other
+
+Purpose:
+To understand customers' product preferences.
+
+### Question 4: How much do you typically spend per shopping trip?
+
+Question Type: Multiple Choice
+
+Options:
+- Below Rs.500
+- Rs.500–Rs.1,000
+- Rs.1,001–Rs.2,500
+- Rs.2,501–Rs.5,000
+- Above Rs.5,000
+- Prefer Not to Say
+
+Purpose:
+To understand customers' average spending range.
+
+### Question 5: How satisfied are you with your overall shopping experience?
+
+Question Type: Linear Scale (1–5)
+
+Scale:
+- 1 – Very Dissatisfied
+- 2 – Dissatisfied
+- 3 – Neither Satisfied nor Dissatisfied
+- 4 – Satisfied
+- 5 – Very Satisfied
+
+Purpose:
+To measure overall customer satisfaction.
+
+### Question 6: How would you rate the variety of products available?
+
+Question Type: Linear Scale (1–5)
+
+Scale:
+- 1 – Very Poor
+- 2 – Poor
+- 3 – Average
+- 4 – Good
+- 5 – Excellent
+
+Purpose:
+To evaluate customer opinions about product variety.
+
+### Question 7: How important is price when choosing a product?
+
+Question Type: Linear Scale (1–5)
+
+Scale:
+- 1 – Not at All Important
+- 2 – Slightly Important
+- 3 – Moderately Important
+- 4 – Very Important
+- 5 – Extremely Important
+
+Purpose:
+To understand the importance of price in purchasing decisions.
+
+### Question 8: Which factors influence your shopping decisions?
+
+Question Type: Checkboxes (Multiple Answers)
+
+Options:
+- Price
+- Product Quality
+- Brand
+- Discounts and Offers
+- Reviews and Ratings
+- Convenience
+
+Purpose:
+To identify the factors influencing customer purchasing decisions.
+
+### Question 9: Have you experienced any difficulty during shopping?
+
+Question Type: Multiple Choice
+
+Options:
+- Yes
+- No
+- Not Sure
+
+Purpose:
+To identify whether customers face difficulties during shopping.
+
+### Question 10: What improvements would you suggest for a better shopping experience?
+
+Question Type: Paragraph (Open-Ended)
+
+Purpose:
+To collect detailed customer feedback and suggestions.
+
+## 4. QUESTION TYPES AND MEASUREMENT SCALES
+
+The survey uses different question types to collect meaningful information.
+
+1. Multiple Choice:
+Used to collect one answer from a list of options.
+
+2. Dropdown:
+Allows respondents to select one option from a dropdown list.
+
+3. Linear Scale:
+Measures customer opinions and satisfaction using a numerical scale from 1 to 5.
+
+4. Checkboxes:
+Allows respondents to select multiple answers.
+
+5. Paragraph:
+Collects detailed feedback in the respondents' own words.
+
+## 5. HOW THE SURVEY AVOIDS BIAS
+
+The survey follows important principles to reduce bias.
+
+- Uses simple and neutral language.
+- Avoids leading questions.
+- Avoids emotionally influencing respondents.
+- Provides balanced answer options.
+- Includes neutral response options where appropriate.
+- Avoids combining multiple questions into one.
+- Allows respondents to express their opinions freely.
+
+### Examples of Biased and Unbiased Questions
+
+Biased Question:
+"Don't you think online shopping is convenient?"
+
+Unbiased Question:
+"How would you describe your online shopping experience?"
+
+Biased Question:
+"How excellent is our product quality?"
+
+Unbiased Question:
+"How would you rate the product quality?"
+
+Biased Question:
+"Why do you always prefer expensive brands?"
+
+Unbiased Question:
+"What factors influence your brand choices?"
+
+## 6. TOOLS USED
+
+- Google Forms
+- Microsoft Excel
+- Notepad
+- GitHub
+
+## 7. SURVEY IMPLEMENTATION
+
+The survey can be implemented using Google Forms.
+
+Steps:
+
+1. Open Google Forms.
+2. Create a new blank form.
+3. Enter the survey title and description.
+4. Add all 10 survey questions.
+5. Select the appropriate question type.
+6. Add answer options and rating scales.
+7. Preview and test the survey.
+8. Share the survey link with respondents.
+9. Collect responses.
+10. Export the responses to Microsoft Excel for analysis.
+
+Google Forms Website:
+https://forms.google.com
+
+## 8. EXPECTED OUTCOME
+
+The expected outcome of this project is a well-structured 10-question survey that collects useful customer information.
+
+The survey will help identify:
+
+- Shopping frequency.
+- Customer preferences.
+- Spending patterns.
+- Customer satisfaction.
+- Purchasing decision factors.
+- Areas for improvement.
+
+## 9. KEY LEARNINGS
+
+Through this project, I learned:
+
+1. How to design unbiased survey questions.
+2. How to select appropriate question types.
+3. How to use rating scales effectively.
+4. How to avoid leading and misleading questions.
+5. How to collect structured customer feedback.
+6. How to prepare surveys for data analysis.
+
+## 10. CONCLUSION
+
+This project helped me understand the importance of designing unbiased surveys for collecting reliable information.
+
+By using multiple-choice questions, dropdowns, linear scales, checkboxes, and open-ended questions, I created a structured customer shopping experience survey.
+
+The project improved my understanding of survey design, question framing, measurement scales, and data collection techniques.
+
+## PROJECT DETAILS
+
+Project Name: Unbiased 10-Question Survey Design
+
+Survey Topic: Customer Shopping Experience Survey
+
+Number of Questions: 10
+
+Tool Used: Google Forms
+
+Documentation: Notepad
+
+Project Status: Survey design and documentation completed.
+
+Note: The actual survey distribution and response collection are separate steps to be completed after designing the questionnaire.
